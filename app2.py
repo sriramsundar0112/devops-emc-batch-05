@@ -1,0 +1,1 @@
+print("Application 2 from console")
